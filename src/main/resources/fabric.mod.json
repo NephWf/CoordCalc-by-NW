@@ -1,0 +1,12 @@
+{
+ "schemaVersion": 1,
+ "id": "coordcalc",
+ "version": "${version}",
+ "name": "Coordinate Calculator by NephWolf",
+ "description": "Overworld <-> Nether coordinate calculator (press C).",
+ "authors": ["NephWolf"],
+ "license": "GPL-3.0-or-later",
+ "environment": "client",
+ "entrypoints": { "client": ["dev.nephwolf.coordcalc.CoordCalcClient"] },
+ "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
